@@ -1,0 +1,802 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/">
+<channel rdf:about="http://www.cyberhq.nl/cyberhq.rss">
+  <title>CyBeRHQ.nl</title>
+  <link>http://www.cyberhq.nl/</link>
+  <description>Marco Wessel's stuff.</description>
+  <items>
+   <rdf:Seq>
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1101079547" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1100980103" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1099832251" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1099774162" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1099504219" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1099489612" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1099383589" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1099247936" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1099225419" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1092997085" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1086617715" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1083487210" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1082291888" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1075760489" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1074242679" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1071832855" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1068587451" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1068151378" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1068130324" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1068040092" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1067969132" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1067890056" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1067542719" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1065262175" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1064099774" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1063272750" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1063151657" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1062181379" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1062170522" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1061734719" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1061581413" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1061432167" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1060736635" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1060381173" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1060021173" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1059823545" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1059063736" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1057894200" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1057773634" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1057758997" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1057548458" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1057451613" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1057423788" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1057366999" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1056432806" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1055255657" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1054625139" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1054597569" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1054565259" />
+       <rdf:li resource="http://www.cyberhq.nl/news/archive/1054420940" />
+      </rdf:Seq>
+  </items>
+</channel>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1101079547">
+  <title>Watch and learn. Or not.</title>
+  <link>http://www.cyberhq.nl/news/archive/1101079547</link>
+  <description>
+      &lt;p&gt;How &lt;a href=&quot;http://www.hoonhorst.nl/Hoonhorst/modules/nieuws/nieuwsdetail.php?pid=151&quot;&gt;&lt;em&gt;not&lt;/em&gt;&lt;/a&gt; to assemble a basketball basket. The accompanying text is in Dutch, but I dont think this needs any explanation. &lt;/p&gt;
+&lt;p&gt;There are two things that can go wrong when assembling this. They managed to do both.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Mon, 22 Nov 2004 00:25:47 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1100980103">
+  <title>Die-hard botfuian</title>
+  <link>http://www.cyberhq.nl/news/archive/1100980103</link>
+  <description>
+      &lt;p&gt;Inspired by my dear ozzie friend &lt;a href=&quot;http://fneep.com/&quot;&gt;Syngin&lt;/a&gt;, I have also started a new IRC bot. His PHP effort could be considered vile. Mine is plain old evil. He'll be doing this in PHP (which means his bot won't live for more than 30 seconds), I'll be doing this in.. &lt;/p&gt;
+&lt;p&gt;Java.&lt;/p&gt;
+&lt;p&gt;Yes. And not only that. I'll be writing the Java in Eclipse. An IDE. &lt;/p&gt;
+&lt;p&gt;Get ready, world.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sat, 20 Nov 2004 20:48:23 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1099832251">
+  <title>Eek..</title>
+  <link>http://www.cyberhq.nl/news/archive/1099832251</link>
+  <description>
+      &lt;p&gt;First, look at this:&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;http://www.cyberhq.nl/images/kiwi.ini.hshaarlem.nl.eth1-day.png&quot;&gt;&lt;/p&gt;
+&lt;p&gt;Then notice, taking into consideration that this link is 10mbit half duplex, that it manages to do 1.4MB/sec sustained over the course of an hour. How the hell is that possible?&lt;/p&gt;
+&lt;p&gt;The reason for this sudden increase in traffic (thank goodness for free bandwidth..) is that I mirrored a movie by the recently murdered filmmaker/columnist Theo van Gogh: Submission. His film critiques the Islam, and some extremist figured he should die because of that.&lt;/p&gt;
+&lt;p&gt;If this continues, I'll have to go ask for 100mbit instead of 10 or my fellow students won't have any bandwidth left... Also interesting is how I never published the location of this mirror anywhere. I have &lt;em&gt;no&lt;/em&gt; idea how people found it. I'm not going to link it here, at least not until I get more bandwidth. Search if you want it.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sun, 07 Nov 2004 13:57:31 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1099774162">
+  <title>Bought a new CD</title>
+  <link>http://www.cyberhq.nl/news/archive/1099774162</link>
+  <description>
+      &lt;p&gt;I bought a new CD today: &lt;a href=&quot;http://www.humanworkshop.com/1/&quot;&gt;Humanworkshop #1&lt;/a&gt;. That alone isn't special, of course.  I buy al lot of CDs. This was the first time however that I got to tell the artist I bought it directly after doing so.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sat, 06 Nov 2004 21:49:22 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1099504219">
+  <title>US Elections</title>
+  <link>http://www.cyberhq.nl/news/archive/1099504219</link>
+  <description>
+      &lt;p&gt;&lt;a href=&quot;http://blog.aurel32.net/index.php?p=10&quot;&gt;Aurelien Jarno&lt;/a&gt; posted this in his blog:
+&lt;blockquote&gt;
+But maybe the question is why US elections is so important for European people. Maybe Europe is not enough united to be an alternative to the US power...
+&lt;/blockquote&gt;&lt;/p&gt;
+&lt;p&gt;Now, his comments form is closed so I'm just going to comment through a trackback.  It is true that the EU isn't as united as the US are. But the US being the &lt;em&gt;United&lt;/em&gt; States of America and the EU just being a European &lt;em&gt;Union&lt;/em&gt; has something to do with this. The countries in Europe are each older than the US in its entirety. Europeans &lt;em&gt;discovered&lt;/em&gt; America. All this happened while the european countries were just that: separate countries, just laying there together in a region we call Europe. We don't want to change that like the US did long ago. Dutch people are primarily Dutch. Being a European comes second.&lt;/p&gt;
+&lt;p&gt;As for the US elections, I don't really understand why we care as much about them as we do our own elections. It probably has something to do with the US being a large country. And large countries can have a big influence on other, smaller countries. So I guess we just want to know who we're dealing with. And of course hope it's not that cowboy.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Wed, 03 Nov 2004 18:50:19 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1099489612">
+  <title>Crap.</title>
+  <link>http://www.cyberhq.nl/news/archive/1099489612</link>
+  <description>
+      &lt;p&gt;Well shit.&lt;/p&gt;
+&lt;p&gt;Let's just hope for a miracle and point at Ohio. Does the average American not &lt;em&gt;care&lt;/em&gt; about this or something?&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Wed, 03 Nov 2004 14:46:52 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1099383589">
+  <title>That thing in the US</title>
+  <link>http://www.cyberhq.nl/news/archive/1099383589</link>
+  <description>
+      &lt;p&gt;Today is the day of the madness in the US. They finally get to try again. Let's all hope they get it right.&lt;/p&gt;
+&lt;p&gt;I don't care much for the US, but still I do hope Bush gets thrown out. Preferably  literally. You see, I do care for the rest of the world. And Bush seems to have that reversed.&lt;/p&gt;
+&lt;p&gt;Anyway. Polls have shown (multiple times, actually) that most people want Kerry up there. I don't think that's entirely true. What people want is &lt;em&gt;not bush&lt;/em&gt;. That basically means anyone &lt;em&gt;but&lt;/em&gt; him will suffice. &lt;/p&gt;
+&lt;p&gt;I hope something good comes out of this day. The benefits are obvious if Bush loses of course. I hope however if he wins in a similar manner to how he did four years ago, the Americans finally realise their voting system is &lt;em&gt;stupid&lt;/em&gt; and they replace it with the &lt;em&gt;proper&lt;/em&gt; way of voting as we Europeans have done it for so long.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Tue, 02 Nov 2004 09:19:49 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1099247936">
+  <title>Tim: you're not alone.</title>
+  <link>http://www.cyberhq.nl/news/archive/1099247936</link>
+  <description>
+      &lt;p&gt;Obviously, my australian friend &lt;a href=&quot;http://tr.openmonkey.com/&quot;&gt;Tim&lt;/a&gt; isn't the only one who finds the naming for the &quot;World Series&quot; somewhat odd. Another &lt;a href=&quot;http://blogs.sun.com/roller/comments/timf/Weblog/baseball&quot;&gt;Tim&lt;/a&gt; has noted this in his blog. He also found an explanation of sorts on &lt;a href=&quot;http://en.wikipedia.org/wiki/World_series#Introduction&quot;&gt;Wikipedia&lt;/a&gt;. &lt;/p&gt;
+&lt;p&gt;My guess would have been that to Americans, the US and Canada are &quot;the world&quot;. They probably think that &quot;jurop-thing&quot; is on another planet. &lt;/p&gt;
+&lt;p&gt;Note to americans: Don't take this too offensively. You know we like to mock you, right? Hell, I know &lt;em&gt;you&lt;/em&gt; like to mock yourselves ;)&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sun, 31 Oct 2004 19:38:56 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1099225419">
+  <title>Planet Botfu</title>
+  <link>http://www.cyberhq.nl/news/archive/1099225419</link>
+  <description>
+      &lt;p&gt;And out of thin air, &lt;a href=&quot;http://planet.cyberhq.nl/&quot;&gt;Planet Botfu&lt;/a&gt; was born. Which basically just means I figured out how to use &lt;a href=&quot;http://www.gnuarch.org/&quot;&gt;arch&lt;/a&gt; (which is truly a pain compared to cvs), managed to get &lt;a href=&quot;http://www.planetplanet.org&quot;&gt;Planet&lt;/a&gt; out of it, and then set it up. I'm sure arch is really nice and all, but if setting up the software you just got takes less time than getting it, something is wrong.&lt;/p&gt;
+&lt;p&gt;Anyway. Now that I have two feeds, it's only a matter of time before we (that is, Tim and me) harrass the other #botfu folks into starting a blog and making that available through RSS.&lt;/p&gt;
+&lt;p&gt;Be warned, you.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sun, 31 Oct 2004 13:23:39 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1092997085">
+  <title>Stupid Al.</title>
+  <link>http://www.cyberhq.nl/news/archive/1092997085</link>
+  <description>
+      &lt;p&gt;&lt;a href=&quot;http://tr.openmonkey.com/&quot;&gt;He's&lt;/a&gt; pestering me again. Again, I tell you.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Fri, 20 Aug 2004 12:18:05 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1086617715">
+  <title>New music incoming</title>
+  <link>http://www.cyberhq.nl/news/archive/1086617715</link>
+  <description>
+      &lt;p&gt;Ordered two new CDs from &lt;a href=&quot;http://www.cdbaby.com/&quot;&gt;CDBaby&lt;/a&gt;. Namely: Daughter Darling (which, some time ago, I said I'd buy) and &lt;a href=&quot;http://www.cdbaby.com/cd/violetta&quot;&gt;Darling Violetta&lt;/a&gt;. Now, if you're an avid Angel watcher like I am, you'll know at least Darling Violetta. They made the theme song and had a few songs played on Buffy the Vampire Slayer.&lt;/p&gt;
+&lt;p&gt;Also this is the first time I ordered CDs at 3 AM.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Mon, 07 Jun 2004 16:15:15 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1083487210">
+  <title>Oh well, why not? Fifth sentence...</title>
+  <link>http://www.cyberhq.nl/news/archive/1083487210</link>
+  <description>
+      &lt;p&gt;&quot;That is, systems can create a specific multicast group for a particular application (a videoconference, for example) and then release that group once the application ends.&quot;
+&lt;blockquote&gt;--&lt;i&gt;IP Switching and Routing essentials&lt;/i&gt;&lt;/blockquote&gt;&lt;/p&gt;
+&lt;p&gt;I &lt;em&gt;swear&lt;/em&gt; this was the nearest book.&lt;/p&gt;
+&lt;p&gt;Anyhow, the instructions, pulled from our favourite Ozzie &lt;a href=&quot;http://tr.openmonkey.com&quot;&gt;Tim&lt;/a&gt;'s journal:&lt;/p&gt;
+
+&lt;ol&gt;
+&lt;li&gt;Grab the nearest book.&lt;/li&gt;
+&lt;li&gt;Open the book to page 23.&lt;/li&gt;
+&lt;li&gt;Find the fifth sentence.&lt;/li&gt;
+&lt;li&gt;Post the text of the sentence in your journal along with these instructions.&lt;/li&gt;
+
+&lt;/ol&gt;
+
+
+  </description>
+  <pubDate>
+    Sun, 02 May 2004 10:40:10 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1082291888">
+  <title>Playfair, enabling your Fair Use of music.</title>
+  <link>http://www.cyberhq.nl/news/archive/1082291888</link>
+  <description>
+      &lt;p&gt;So, there's this little app called &lt;code&gt;Playfair&lt;/code&gt;, that strips iTunes Music Store AACs of their encryption, enabling you to play the files on computers that can't run iTunes, and on AAC-enabled devices that aren't iPods. Apple, of course, doesn't like this.&lt;/p&gt;
+&lt;p&gt;Apple then proceeded to have it pulled off &lt;a href=&quot;http://www.sourceforge.net&quot;&gt;Sourceforge&lt;/a&gt;, because the US has this DMCA thingy to protect businesses from the evil consumers they make products for. I'm not surprised that Sourceforge had to pull it - they are on US soil, after all. I am surprised, however, that &lt;a href=&quot;http://www.sarovar.org&quot;&gt;Sarovar&lt;/a&gt;, an Indian sourceforge-alike that became the new home of the project, pulled it. The Cease and Desist letter Ppple had sent to them consisted basically of bullshit.&lt;/p&gt;
+&lt;p&gt;It's gone now, you say. Nope. The day it disappeared from Sarovar, I ran into it. I saw this coming, so I mirrored it. There is &lt;strong&gt;no law&lt;/strong&gt; in the Netherlands that prevents you from excercising your right to fair use of copyrighted works, so it should be available for some time to come.&lt;/p&gt;
+&lt;p&gt;You can find it &lt;a href=&quot;http://www.ini.hshaarlem.nl/mirror/playfair&quot;&gt;here&lt;/a&gt;. Remember, making music available for download without paying to do so &lt;em&gt;is&lt;/em&gt; illegal, so keep it to yourself. Also, if you're on US territory you can't legally use it.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sun, 18 Apr 2004 14:38:08 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1075760489">
+  <title>Speed increase</title>
+  <link>http://www.cyberhq.nl/news/archive/1075760489</link>
+  <description>
+      &lt;p&gt;This very page is now served by a much faster machine on a much faster line. It should be very much noticable. Especially the fact that zope doesn't need to be swapped in with every first access should speed up matters greatly.&lt;/p&gt;
+&lt;p&gt;(Oh, it's &lt;a href=&quot;http://www.ini.hshaarlem.nl&quot;&gt;this&lt;/a&gt; machine now)&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Mon, 02 Feb 2004 23:21:29 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1074242679">
+  <title>Mandatory update</title>
+  <link>http://www.cyberhq.nl/news/archive/1074242679</link>
+  <description>
+      &lt;p&gt;Some weird australian guy named &lt;a href=&quot;http://tr.openmonkey.com&quot;&gt;Tim&lt;/a&gt; told me to update. I'm just doing what I'm told.&lt;/p&gt;
+&lt;p&gt;Cough.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Fri, 16 Jan 2004 09:44:39 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1071832855">
+  <title>So smooth..</title>
+  <link>http://www.cyberhq.nl/news/archive/1071832855</link>
+  <description>
+      &lt;p&gt;Bought me some new skis a few days ago (Atomic C9.2, &lt;a href=&quot;http://www.planet.nl/~hpwessel/got/skis.jpg&quot;&gt;picture here&lt;/a&gt;). I can't wait for my vacation to try them out, so instead I'll be moving my arse and those skis to &lt;a href=&quot;http://www.snowplanet.nl/&quot;&gt;SnowPlanet&lt;/a&gt; (which is practically next door) in a bit and give them a whirl. I still can't wait...&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Fri, 19 Dec 2003 12:20:55 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1068587451">
+  <title>Syngin...</title>
+  <link>http://www.cyberhq.nl/news/archive/1068587451</link>
+  <description>
+      &lt;p&gt;Don't come on IRC when I'm not there to notice it, damnit!&lt;/p&gt;
+&lt;p&gt;(Oh, and I don't have an in memoriam page for you or something, carol remembered wrongly.)&lt;/p&gt;
+&lt;p&gt;Other Ozzie (Yes Safari_Al, you): Get your ass back in there as well.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Tue, 11 Nov 2003 22:50:51 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1068151378">
+  <title>You're kidding, right?</title>
+  <link>http://www.cyberhq.nl/news/archive/1068151378</link>
+  <description>
+      &lt;p&gt;It would seem that two days ago, &lt;a href=&quot;http://www.catb.org/~esr&quot;&gt;some guy, tri-letterized as ESR&lt;/a&gt;, thought it'd be a good idea to create an &lt;em&gt;emblem&lt;/em&gt; for the entire hacker community. While I agree that having such a thing might be a good idea, he could have at least &lt;em&gt;asked&lt;/em&gt; that same community if they agreed with him about the emblem.&lt;/p&gt;
+&lt;p&gt;Let me show it to you:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://www.catb.org/hacker-emblem/&quot;&gt;
+&lt;img src=&quot;http://www.catb.org/hacker-emblem/glider.png&quot; alt=&quot;hacker emblem&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Clickable to get to the page he made about it. In my opinion, it sucks. If you need to write a webpage about an emblem to explain what it means, you should consider stepping out of the emblem-making-business. In fact, I think this pretty much says enough: &lt;i&gt;&quot;About half the hackers this idea was alpha-tested on instantaneously said &quot;Wow! Cool!&quot; without needing any further explanation.&quot;&lt;/i&gt; Great. So &lt;em&gt;half&lt;/em&gt; of the knowledgeable people you spoke to about it knew what it was. A (very) rough estimate on my side tells me that anywhere between zero and five percent of the folks browsing the internet will understand it. What use is an emblem if 95% of the people who will ever see it have no clue what it means, and what it stands for?&lt;/p&gt;
+&lt;p&gt;Now, this guy also maintains the Hacker-HOWTO, jargon, and some other things. Then I found this on his &quot;Who is ESR?&quot; page: &lt;i&gt;&quot;I'm a long-time hacker&quot;&lt;/i&gt;; and then this: &lt;i&gt;Today I'm one of the half-dozen or so most influential people in that movement; in fact, a lot of people would put me among the top three, with Linus Torvalds and Richard M. Stallman.&quot;&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;This struck me as weird. I distictly recall reading something about self-proclaimed hackers in his howto and how real hackers don't call themselves as such, so I went looking for it. It wasn't there. Makes me wonder.. &lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Thu, 06 Nov 2003 21:42:58 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1068130324">
+  <title>Free licenced music from Creative Commons</title>
+  <link>http://www.cyberhq.nl/news/archive/1068130324</link>
+  <description>
+      &lt;p&gt;&lt;a href=&quot;http://www.creativecommons.org&quot;&gt;Creative Commons&lt;/a&gt; have a new CD out, called &lt;a href=&quot;http://creativecommons.org/weblog/archive/2003/10/#3873&quot;&gt;Copy me/Remix me&lt;/a&gt;. It features &lt;i&gt;a variety of music from an even wider variety of artists&lt;/i&gt;, and it's available for &lt;a href=&quot;http://creativecommons.org/extras/copyremix&quot;&gt;download&lt;/a&gt;. &lt;/p&gt;
+&lt;p&gt;I've listened to the CD, it is indeed quite varied. Fifteen songs, thirteen unlike any of the others (the last two are remixes of the first song.) I have no favourite. I just like them all. In fact, I wish they would press a CD so I can buy that instead of downloading MP3s. Though I guess that's only really possible if the authors of the music provide lossless versions.&lt;/p&gt;
+&lt;p&gt;For now though, I'd be happy if they had printable cover art. I guess so far I'm stuck with creating a cover myself. Licenced with a Creative Commons licence, of course.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Thu, 06 Nov 2003 15:52:04 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1068040092">
+  <title>Checking logs for google queries is fun!</title>
+  <link>http://www.cyberhq.nl/news/archive/1068040092</link>
+  <description>
+      &lt;p&gt;Every once in a while, I check my logs for google searches. It's really interesting to know what people google for when they get to your page. It's also really funny. Of course there's the obvious stuff, like googling for my name, e-mail address, or the guide I wrote to get &lt;a href=&quot;http://www.cyberhq.nl/static/win2003.stx&quot;&gt;win2k3 working on less than 128MB of RAM&lt;/a&gt;, but there are also quite a few less obvious searches. My favourites so far, in no particular order:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&quot;nl fuck&quot; (No. 1 hit)&lt;/li&gt;
+&lt;li&gt;&quot;fuck lawyers&quot; (No. 1 hit)&lt;/li&gt;
+&lt;li&gt;&quot;difference between powerpc and x86&quot; (Happens more often, but it's funny when someone from intel.com does it)&lt;/li&gt;
+&lt;li&gt;&quot;wessel swimwear&quot; (what the fuck..?)&lt;/li&gt;
+&lt;li&gt;&quot;drool job&quot;&lt;/li&gt;
+
+&lt;/ul&gt;
+&lt;p&gt;I really laugh my ass off at some of the stuff people google for when they get to me. Please, keep 'em coming!&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Wed, 05 Nov 2003 14:48:12 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1067969132">
+  <title>TrackBacking baby, yeah!</title>
+  <link>http://www.cyberhq.nl/news/archive/1067969132</link>
+  <description>
+      &lt;p&gt;I should now be fully trackback-enabled. If you're reading this and have a weblogging tool functional that supports sending trackbacks, please give it a whirl. I need to know whether it works with other software than my own, and I need to know if the auto-discovery of urls works (it should!). You can get the trackback url by clicking the permalink, above.&lt;/p&gt;
+&lt;p&gt;If you find it doesn't show up immediately (which it should), please contact me so I can figure out what's wrong. &lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Tue, 04 Nov 2003 19:05:32 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1067890056">
+  <title>Google's standard answer to this question</title>
+  <link>http://www.cyberhq.nl/news/archive/1067890056</link>
+  <description>
+      &lt;p&gt;I got a reply from google:&lt;/p&gt;
+&lt;p&gt;&lt;i&gt;Hi Marco,&lt;/p&gt;
+&lt;p&gt;Thank you for your note. The unusual activity you are observing is part
+of an experiment aimed at improving Google's search quality. Please be
+assured that this behavior is only temporary.&lt;/p&gt;
+&lt;p&gt;If it is adversely affecting your server, please let us know, and we will
+stop the activity.&lt;/p&gt;
+&lt;p&gt;Regards,
+The Google Team
+&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;Not much use indeed. Naturally I've asked for a more specific answer.
+&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Mon, 03 Nov 2003 21:07:36 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1067542719">
+  <title>Google crawls IRC?</title>
+  <link>http://www.cyberhq.nl/news/archive/1067542719</link>
+  <description>
+      &lt;p&gt;So a few times now we've noticed this happening:
+&lt;pre&gt;
+ Oct 30 18:25:10 --&amp;gt; eddie36 (~Eddie@216-239-45-4.google.com) has joined #botfu
+ Oct 30 18:26:59 -(pippin)- eddie36 why are you here?
+ Oct 30 18:27:11 &amp;lt;-- eddie36 (~Eddie@216-239-45-4.google.com) has left #botfu (eddie36)
+&lt;/pre&gt;
+&lt;/p&gt;
+&lt;p&gt;As you can see, it joins, doesn't respond to anything, and leaves a minute later.
+I've e-mailed the nice folks at Google. Not because I don't like what's happening, but because everyone who's seen this (not to forget their dogs) seems to be wondering what the hell it's doing it &lt;em&gt;for&lt;/em&gt;. I know I do.&lt;/p&gt;
+&lt;p&gt;Naturally, other people have posted this as well. &lt;a href=&quot;http://www.manero.org/weblog/archives/000133.html&quot;&gt;Here&lt;/a&gt;'s one.&lt;/p&gt;
+&lt;p&gt;I'll be sure to post the answer.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Thu, 30 Oct 2003 20:38:39 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1065262175">
+  <title>Nine Teens</title>
+  <link>http://www.cyberhq.nl/news/archive/1065262175</link>
+  <description>
+      &lt;p&gt;So, a couple of weeks since my last post along the road that is life, I decided to post some news again. What's the occasion, you ask? I turned 19 today. I feel so much older than I did yesterday. &lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sat, 04 Oct 2003 11:09:35 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1064099774">
+  <title>Toilet humor done right</title>
+  <link>http://www.cyberhq.nl/news/archive/1064099774</link>
+  <description>
+      &lt;p&gt;I know this is sorta old, but I hadn't read it yet...&lt;/p&gt;
+&lt;p&gt;I nearly killed myself by reading &lt;a href=&quot;http://shtick.org/Misc/ryans.htm&quot;&gt;this story about someone going to the restroom&lt;/a&gt;. It's so funny I litterally had tears in my eyes. If you turn up dead after reading this, don't say I didn't warn you (well, I guess you won't, but just to be sure...)&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sun, 21 Sep 2003 01:16:14 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1063272750">
+  <title>Black van stopped at my door</title>
+  <link>http://www.cyberhq.nl/news/archive/1063272750</link>
+  <description>
+      &lt;p&gt;Terrorists! I thought. Nope, it was a &lt;a href=&quot;http://www.ups.com&quot;&gt;UPS&lt;/a&gt; van without the familiar gold-brown markings. Bringing me not one, but two packages! One with my &lt;a href=&quot;http://www.planet.nl/~hpwessel/broken_miho-full.jpg&quot;&gt;ueberposter&lt;/a&gt; (damn, it r0ks), and one with the &lt;a href=&quot;http://www.cyberhq.nl/news/archive/1063151657&quot;&gt;other goodies&lt;/a&gt;. Typing on one of those rollup keyboards is sorta weird.&lt;/p&gt;
+&lt;p&gt;My mug is positively &lt;em&gt;huge&lt;/em&gt;. Mega-mug is no overstatement. The diameter on the inside at the top is 10.5cm! It's in the dishwasher now, can't wait to fill it up with tea or something. &lt;/p&gt;
+&lt;p&gt;The book looks awesome. I like reading the comments at the bottom where they still used the 4-panel layout. Gives you some insight into why a certain strip is what it is. &lt;/p&gt;
+&lt;p&gt;I'm also wondering what I'm going to do with the poster. I'm pretty sure I'm going to get it framed - I just don't know how. Nor where to get a frame. Never had anything framed before. And then comes the question of how I'm going to stick it up to a wall. I wonder if anything exists to hold framed stuff up without needing to drill a hole. &lt;/p&gt;
+&lt;p&gt;So yeah, I'm thrilled.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Thu, 11 Sep 2003 11:32:30 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1063151657">
+  <title>MegaTokyo Goodness</title>
+  <link>http://www.cyberhq.nl/news/archive/1063151657</link>
+  <description>
+      &lt;p&gt;My order for the some &lt;a href=&quot;http://www.megatokyo.com&quot;&gt;Megatokyo&lt;/a&gt; gear from &lt;a href=&quot;http://www.thinkgeek.com&quot;&gt;ThinkGeek&lt;/a&gt; is out there. Hell, it's been shipped already. I ordered an &lt;a href=&quot;http://www.thinkgeek.com/interests/megatokyo/coolthings/5c2a/&quot;&gt;MT graphic novel&lt;/a&gt; (basically just the strips plus some extras on paper), an &lt;a href=&quot;http://www.thinkgeek.com/interests/megatokyo/coolthings/5bb7/&quot;&gt;MT mug&lt;/a&gt; (A mega-mug for your mega-beverage), and the &lt;a href=&quot;http://www.thinkgeek.com/interests/megatokyo/coolthings/6188/&quot;&gt;Broken Miho Poster&lt;/a&gt; (&lt;em&gt;beautiful&lt;/em&gt; poster. If you don't agree, I'll &lt;em&gt;make&lt;/em&gt; you agree.) Oh, and a &lt;a href=&quot;http://www.thinkgeek.com/computing/input/keyboards/5a7f/&quot;&gt;RollUp Keyboard&lt;/a&gt; for a friend. I hope customs will give me some love.&lt;/p&gt;
+&lt;p&gt;I can't wait for it to come in.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Wed, 10 Sep 2003 01:54:17 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1062181379">
+  <title>Save the 3FM-chick!</title>
+  <link>http://www.cyberhq.nl/news/archive/1062181379</link>
+  <description>
+      &lt;p&gt;Dutch folk:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://3fm.fok.nl/~breuls/pub/petitie.fok&quot;&gt;&lt;img src=&quot;http://images.fok.nl/upload/banner.petitie.3fm.gif&quot; border=0&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Help save the 3FM-chick, and save our best public radio station!&lt;/p&gt;
+&lt;p&gt;Have a look at the new &lt;a href=&quot;http://www.3fm.nl&quot;&gt;3FM site&lt;/a&gt;, and be sure to clean up after vomiting. The new logo is &lt;strong&gt;hideous&lt;/strong&gt;. Compare it to the chick in the logo above. Isn't that much nicer?&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;http://frontpage.fok.nl/i/s/chicksmiley.gif&quot;&gt;&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Fri, 29 Aug 2003 20:22:59 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1062170522">
+  <title>Yay! Mail!</title>
+  <link>http://www.cyberhq.nl/news/archive/1062170522</link>
+  <description>
+      &lt;p&gt;My &lt;a href=&quot;http://www.cdbaby.com/cd/kinzaza&quot;&gt;Kin Za Za&lt;/a&gt; CD arrived at my doorstep this morning. Listening to it now. It's every bit as good as I thought it would be. And better. The packaging is pretty cool. It folds out to become a long cardboard strip, with small descriptions for the songs and nifty artwork. You'll have to buy it and see for yourself.&lt;/p&gt;
+&lt;p&gt;I also bought &lt;a href=&quot;http://www.saybia.dk/&quot;&gt;Saybia&lt;/a&gt;'s album, which &lt;em&gt;seems&lt;/em&gt; to be titled When You Sleep. There is no indication that this is true, besides it being printed in tiny letters on the CD. But that's good enough for me.&lt;/p&gt;
+&lt;p&gt;Buying this CD took me about two hours. Only 5-or-so minutes of these two hours were spent in the store. The rest was spent travelling from my house to the store and back again. Twice. So next time I buy a CD, I will need to think of getting the discs inserted in the case. Should save me much time.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Fri, 29 Aug 2003 17:22:02 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1061734719">
+  <title>Babies selling CDs...</title>
+  <link>http://www.cyberhq.nl/news/archive/1061734719</link>
+  <description>
+      &lt;p&gt;Check out &lt;a href=&quot;http://www.cdbaby.com&quot;&gt;CDBaby.com&lt;/a&gt; for one crapload of independent music. There's some &lt;em&gt;really&lt;/em&gt; good stuff in there that I doubt you've ever heard of before. And they provide 2-minute MP3 (128kbps) and realaudio previews for most albums.&lt;/p&gt;
+&lt;p&gt;Take a listen, for example, at &lt;a href=&quot;http://www.cdbaby.com/cd/daughterdarling&quot;&gt;Daughter Darling&lt;/a&gt; (thanks Tim). Great voice, cool music. Very wantable. From Singapore comes &lt;a href=&quot;http://www.cdbaby.com/cd/throb&quot;&gt;Throb&lt;/a&gt;. Described as &quot;the best chill music&quot;, I really dig this. Then there's &lt;a href=&quot;http://www.cdbaby.com/cd/kinzaza&quot;&gt;Kin Za Za&lt;/a&gt;. Now that I &lt;em&gt;love&lt;/em&gt;. No hesitation, order sent out straight away. I hope to get it in soon.&lt;/p&gt;
+&lt;p&gt;The company itself seems great too. Unlike most websites like these, they run on OpenBSD, don't use IE-only html (in fact, they recommend Mozilla or Opera), and &lt;strong&gt;don't store your credit-card info&lt;/strong&gt;. Yes, this means you have to type it in every time you order. It also means no one can get at sensitive information. Have a look at the &lt;a href=&quot;http://www.cdbaby.com/about&quot;&gt;about section&lt;/a&gt; for more info. &lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sun, 24 Aug 2003 16:18:39 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1061581413">
+  <title>Yeah, I'm a mobber. Mob #2.</title>
+  <link>http://www.cyberhq.nl/news/archive/1061581413</link>
+  <description>
+      &lt;p&gt;Just got back from mob #2 in Amsterdam. We were instructed to put out a `fire`, using water from the pond in the Vondelpark. This mob, I feel, was somewhat more chaotic than &lt;a href=&quot;http://www.cyberhq.nl/news/archive/1060381173&quot;&gt;the previous mob&lt;/a&gt;. There was much running, and much throwing of water. Not sure if anyone got wet.&lt;/p&gt;
+&lt;p&gt;Another problem with this mob was the location itself. Lots of people had trouble finding the `fire`. It might be clear on the map (yes, we had a map with the instructions), but in real life one side of the park resembles the other side like a drugged junkie does a beggar. Some simply waited for others to begin getting water and running to the `fire`.&lt;/p&gt;
+&lt;p&gt;All in all, the mob went well. Except lots of people left their bags behind at the `fire` site. This needs to stop, people. Take your stuff with you or dump it in a litterbin. Don't give flashmobs a bad reputation by leaving lots of litter behind in an otherwise pretty clean park. Don't ruin it for the rest of us.&lt;/p&gt;
+&lt;p&gt;Naturally I took some time to take pictures. I stuck 'em up &lt;a href=&quot;http://www.planet.nl/~hpwessel/mob2/&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Fri, 22 Aug 2003 21:43:33 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1061432167">
+  <title>Understatement of the year</title>
+  <link>http://www.cyberhq.nl/news/archive/1061432167</link>
+  <description>
+      &lt;p&gt;My new &lt;a href=&quot;http://www.sennheiser.com/&quot;&gt;Sennheiser&lt;/a&gt; headphones are quite an improvement over my &lt;a href=&quot;http://www.vivanco.com/&quot;&gt;Vivanco&lt;/a&gt; phones. Much more comfortable, circumaural (enclose the ear instead of sitting on top of it), awesome sound. I love them.&lt;/p&gt;
+&lt;p&gt;I got &lt;a href=&quot;http://www.sennheiser.com/sennheiser/icm_eng.nsf/root/products_headphones_homeuse_hifisystems_04486&quot;&gt;these&lt;/a&gt;, btw.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Thu, 21 Aug 2003 04:16:07 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1060736635">
+  <title>Why CDs these days suck.</title>
+  <link>http://www.cyberhq.nl/news/archive/1060736635</link>
+  <description>
+      &lt;p&gt;I found a link on the &lt;a href=&quot;http://www.hydrogenaudio.org/&quot;&gt;HydrogenAudio Forums&lt;/a&gt; to an article about the LOUDER IS BETTER principle that (nearly?) all the record labels use these days. Naturally, louder is &lt;strong&gt;not&lt;/strong&gt; better. It makes CDs sound flat, and generally sucky. You'll have a hard time finding a CD that is properly mastered.&lt;/p&gt;
+&lt;p&gt;If you can really hear what is in fact the total destruction of an artist's music (most people don't pay attention to it at all, they just don't know how it's supposed to sound), you should write to the artist(s). Complain about it. Perhaps they'll realise it too, and complain to the label. If you write to the label, be sure to WRITE IN ALL CAPS, the article explains why.&lt;/p&gt;
+&lt;p&gt;Anyway, the article is here: &lt;a href=&quot;http://www.prorec.com/prorec/articles.nsf/articles/8A133F52D0FD71AB86256C2E005DAF1C&quot;&gt;Rip Rowan: Over the Limit&lt;/a&gt;&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Wed, 13 Aug 2003 03:03:55 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1060381173">
+  <title>Flashing mobs</title>
+  <link>http://www.cyberhq.nl/news/archive/1060381173</link>
+  <description>
+      &lt;p&gt;Participated in my first &lt;a href=&quot;http://www.cheesebikini.com&quot;&gt;FlashMob&lt;/a&gt; today. Also happened to be the first &lt;a href=&quot;http://www.geocities.com/amsterdammobs&quot;&gt;Dutch FlashMob&lt;/a&gt; (&lt;a href=&quot;http://www.dutchmobbing.com&quot;&gt;forum&lt;/a&gt;, mostly Dutch). It was, as expected, mad fun. The assignment was as follows:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;18.59: Get your instructions at the specified place (which was dependent on birth date)&lt;/li&gt;
+&lt;li&gt;19.17: Go to the mob location. Do not arrive here before 19.16.
+  Everyone coming out of the supermarket is a `celebrity`. You have been 
+  waiting for hours for him/her to appear. Photograph (with flash!)
+  the `celebrities`.&lt;/li&gt;
+&lt;li&gt;19.21: Leave the mob location. Don't linger around.&lt;/li&gt;
+
+&lt;/ul&gt;
+&lt;p&gt;Not quite as complex as the NY-mobs, with multiple times to do different things. But for a first DutchMob, I think it turned out awesome. I can't wait for the next mob. &lt;/p&gt;
+&lt;p&gt;I've uploaded the pictures I took &lt;a href=&quot;http://www.planet.nl/~hpwessel/fm/&quot;&gt;here&lt;/a&gt;, though most are blurry and generally bad because I was trying to make as many pictures as possible. Others have uploaded some pictures too. &lt;a href=&quot;http://www.xs4all.nl/~rckoenes/mod&quot;&gt;rckoenes&lt;/a&gt;, &lt;a href=&quot;http://www.euronet.nl/~jfdeboer/flashmob/&quot;&gt;Cowboy_Bebop&lt;/a&gt;, &lt;a href=&quot;http://www.gizz.demon.nl/gizz/flashmob/&quot;&gt;Gizz&lt;/a&gt;, &lt;a href=&quot;http://www.xs4all.nl/~locuta/mob/&quot;&gt;locuta&lt;/a&gt;, and probably others I don't know about.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;update&lt;/strong&gt;: Oops, wrong URL for the dutchmobbing forum. Corrected it.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sat, 09 Aug 2003 00:19:33 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1060021173">
+  <title>Fuck Lawyers!</title>
+  <link>http://www.cyberhq.nl/news/archive/1060021173</link>
+  <description>
+      &lt;p&gt;From &lt;a href=&quot;http://www.kuro5hin.org&quot;&gt;Kuro5hin&lt;/a&gt; comes linked to me the &quot;best fucking legal document in the world.&quot; I love it. Read it &lt;a href=&quot;http://www.thesmokinggun.com/archive/fword1.html&quot;&gt;here&lt;/a&gt;. Seven pages of legal fucking goodness.&lt;/p&gt;
+&lt;p&gt;And people think Americans are fucking loonies.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Mon, 04 Aug 2003 20:19:33 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1059823545">
+  <title>So, back home.</title>
+  <link>http://www.cyberhq.nl/news/archive/1059823545</link>
+  <description>
+      &lt;p&gt;After three weeks of h0t weather, I'm back home. The high temperature does have one huge plus, I've found out. I'm now sort-of used to it, so I can properly sleep here, where it's somewhat colder. &lt;/p&gt;
+&lt;p&gt;Three weeks of camping have reassured me how much I hate tents and anything related. The first week, at &lt;a href=&quot;http://www.toscanavillage.com/&quot;&gt;Camping Toscana Village&lt;/a&gt;, the damn campsite didn't even have toilet paper. You had to carry a roll of toilet paper everytime you wanted to have a good p00. Thank goodness I was within 25 steps of the toilets. The second and third weeks, at &lt;a href=&quot;http://www.pianidiclodia.it/&quot;&gt;Camping Piani Di Clodia&lt;/a&gt;, were somewhat better in that respect. There was that little thing where there was no means of getting drunk after 11 pm, but who would want that anyway?&lt;/p&gt;
+&lt;p&gt;Anyway. Italians seem to love underwear. And especially sexy underwear. In every mall in every city, there is at least one &lt;a href=&quot;http://www.intimissimi.it/&quot;&gt;Intimissimi&lt;/a&gt; store (sexy underwear). Most of the time, there's a &lt;a href=&quot;http://www.calzedonia.it/&quot;&gt;Calzedonia&lt;/a&gt; (sexy swimwear) within 20 steps of it, accompanied again in close range by an &lt;a href=&quot;http://www.intimo3.it/&quot;&gt;Intimo3&lt;/a&gt; (sexy underwear and swimwear) store. Really, it's overkill.&lt;/p&gt;
+&lt;p&gt;One thing those crazy Italians do well: they know how to make food.
+&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sat, 02 Aug 2003 13:25:45 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1059063736">
+  <title>Bonjourno. Or something.</title>
+  <link>http://www.cyberhq.nl/news/archive/1059063736</link>
+  <description>
+      &lt;p&gt;So, posting from italy on a sucky Internet Corner machine, with a sucky keyboard
+and a sucky connection. It is hot. Help-I-just-fainted-because-of-the-heat hot.
+Not so much a problem, you say. Just jump in the pool and be cooled off. This is
+true, but the problem is't so much h0tness during the day: it causes insomnia. &lt;/p&gt;
+&lt;p&gt;Anyway, having a good time otherwise. Except the bar closes at 23:30. Assholes.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Thu, 24 Jul 2003 18:22:16 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1057894200">
+  <title>Gone Fishin'</title>
+  <link>http://www.cyberhq.nl/news/archive/1057894200</link>
+  <description>
+      &lt;p&gt;Actually, gone to Italy. For three weeks or so. Chances of finding proper inet access in Italy are slim, so expect quietness.&lt;/p&gt;
+&lt;p&gt;Later!&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Fri, 11 Jul 2003 05:30:00 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1057773634">
+  <title>PowerPC vs. x86</title>
+  <link>http://www.cyberhq.nl/news/archive/1057773634</link>
+  <description>
+      &lt;p&gt;Nicholas Blachford has written an interesting &lt;a href=&quot;http://www.osnews.com/story.php?news_id=3997&quot;&gt;article&lt;/a&gt; that discusses the difference between x86 (pentium and such) processors and powerpc processors. Sure, I've seen such articles before, but they were all biased. Even though this particular article was written by someone who works for a company that develops &lt;a href=&quot;http://www.pegasosppc.com/&quot;&gt;PowerPC based motherboards&lt;/a&gt;, and an accompanying &lt;a href=&quot;http://www.morphos.net/&quot;&gt;Operating System&lt;/a&gt;, I couldn't find anything that looked biased.&lt;/p&gt;
+&lt;p&gt;If you run an x86 (pretty good chance there), and think it's perfect: read the article. If you have a ppc and want to know &lt;em&gt;why&lt;/em&gt; it's better than the neighbour's x86: read the article. If your nickname is JJJ: read the damn article.&lt;/p&gt;
+&lt;p&gt;Thanks to &lt;a href=&quot;http://www.bromstraat.net/&quot;&gt;Felix&lt;/a&gt; for the link.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Wed, 09 Jul 2003 20:00:34 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1057758997">
+  <title>XMLful goodness.</title>
+  <link>http://www.cyberhq.nl/news/archive/1057758997</link>
+  <description>
+      &lt;p&gt;Notice anything different? Well?&lt;/p&gt;
+&lt;p&gt;Ok, it's the little blue XML button at the top right. Click that, and you'll be presented with an &lt;a href=&quot;http://web.resource.org/rss/1.0/spec&quot;&gt;RSS feed&lt;/a&gt; of my news stuffs. Whether or not it opens in your browser or your rss aggregator depends on too many things to mention, but if you get it in your browser you can just paste the url in your aggregator. Some smart aggregators can figure the url out by themselves by just pointing them at my main page. (&lt;a href=&quot;http://www.nongnu.org/straw/&quot;&gt;Straw&lt;/a&gt; is an example of this.)&lt;/p&gt;
+&lt;p&gt;Naturally I'll have to elaborate on this a little. RSS feeds are a way of keeping track of updates on a website, without having to visit the site every so often. Instead, you point a feed aggregator to the RSS feed, and it will download and check the feed every &lt;em&gt;x&lt;/em&gt; minutes. It'll then update its own list, keeping track of what you've read and what not. You click on a title, and it displays a summary (or, depending on the feed, the entire article). If you want to read more, you have it open your browser. It's a great timesaver.&lt;/p&gt;
+&lt;p&gt;Oh, and yes. That button is usually orange. But since my site is blue, I got out my trusty paintbrush (of type &lt;a href=&quot;http://www.gimp.org/&quot;&gt;GIMP&lt;/a&gt;, naturally), and painted it blue. Then I went through some hoops to get it displayed properly in all browsers (My god, IE sucks), and there it is! Magic!&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Wed, 09 Jul 2003 15:56:37 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1057548458">
+  <title>Skr33pt kiddies...</title>
+  <link>http://www.cyberhq.nl/news/archive/1057548458</link>
+  <description>
+      &lt;p&gt;If you're reading this: Either stop annoying me on IRC, or come over here so I can shove a pineapple up your ass. With a bulldozer. &lt;/p&gt;
+&lt;p&gt;Really, where's the fun in flooding an IRC channel or two? Sure it annoys people (mostly the folks cleaning up the mess), but there's no recognition other than &quot;what a stupid prick&quot;. Please, get a fucking life and start contributing to a nice Free Software project.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Mon, 07 Jul 2003 05:27:38 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1057451613">
+  <title>Ageless, indeed.</title>
+  <link>http://www.cyberhq.nl/news/archive/1057451613</link>
+  <description>
+      &lt;p&gt;While browsing through the &lt;a href=&quot;http://jenett.org/ageless/&quot;&gt;Ageless Project&lt;/a&gt; site, I found &lt;a href=&quot;http://guysanddolls.blogspot.com/&quot;&gt;this guy&lt;/a&gt;, who has the exact same birthday (October 4, 1984) as me! Unfortunately, he hasn't updated in a while. Still, I wonder if there are more people who share my birthday, and also have their own website with a journal of some sorts.&lt;/p&gt;
+&lt;p&gt;Looking through the &lt;a href=&quot;http://jenett.org/ageless/&quot;&gt;Ageless Project&lt;/a&gt; for people of your own age is quite fun. I think it's pretty nifty to read what other people your age are writing. I found this girl called &lt;a href=&quot;http://swcprincess.diaryland.com/&quot;&gt;Emma&lt;/a&gt;'s journal for example to be particularly amusing. Another girl named &lt;a href=&quot;http://www.poetic-soul.com/&quot;&gt;Faith&lt;/a&gt; has one of the most beautiful designs I've ever seen, even if it does say IE-only (which I haven't tested.) There's even &lt;a href=&quot;http://www.castagno.com/katie/&quot;&gt;a thirteen-year-old&lt;/a&gt; listed! (And a &lt;a href=&quot;http://www.teyahland.com/journal/&quot;&gt;toddler&lt;/a&gt;, maintained by parents.)&lt;/p&gt;
+&lt;p&gt;There are really a lot of them listed, some more fun than others, some quite dead (from not updated to plain-and-simple 404s.). It's hours of fun. Oh, and they should all be free of pop-up/unders!&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sun, 06 Jul 2003 02:33:33 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1057423788">
+  <title>No more Pop-Unders!</title>
+  <link>http://www.cyberhq.nl/news/archive/1057423788</link>
+  <description>
+      &lt;p&gt;I found a site that takes &lt;a href=&quot;http://jenett.org/asap/&quot;&gt;A Stand Against Pop-unders (ASAP!)&lt;/a&gt;. I instantly decided to support this initiative, and put a small button under the navigation links. If you have a site and hate pop-unders, do so too!&lt;/p&gt;
+&lt;p&gt;I'd stick up an &lt;a href=&quot;http://jenett.org/ageless/&quot;&gt;Ageless&lt;/a&gt; button too, but I don't like to clutter the page too much. Maybe some other time.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sat, 05 Jul 2003 18:49:48 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1057366999">
+  <title>Another voice lost.</title>
+  <link>http://www.cyberhq.nl/news/archive/1057366999</link>
+  <description>
+      &lt;p&gt;One of my favourite radio DJs had her last show, uh, yesterday. &lt;a href=&quot;http://www.3fm.nl/isabelle&quot;&gt;Isabelle&lt;/a&gt; on &lt;a href=&quot;http://www.3fm.nl&quot;&gt;Radio 3FM&lt;/a&gt; always meant nice music, and nice blabbering inbetween songs ;) It's sad to hear another female voice lost. There are so few of them on
+the radio here =\&lt;/p&gt;
+&lt;p&gt;I hope I get one of those &lt;a href=&quot;http://web03.nps.nl/jerome/templates/isabelle/gfx/isa_tshirt.jpg&quot;&gt;T-shirts&lt;/a&gt; they were giving away! ;)&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sat, 05 Jul 2003 03:03:19 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1056432806">
+  <title>*drool*</title>
+  <link>http://www.cyberhq.nl/news/archive/1056432806</link>
+  <description>
+      &lt;p&gt;So. Apple has some new &lt;a href=&quot;http://www.apple.com/powermac&quot;&gt;hardware&lt;/a&gt; out. I want one. 64-bit IBM PowerPC 970 goodness. They call it G5 though. Anyway, these things should really scream. And run circles around those primitive x86 things. I think the &lt;a href=&quot;http://www.apple.com/hardware/powermacg4/&quot;&gt;QuickSilver G4&lt;/a&gt; casing is a little more attractive, but these seem to grow on you. I like the new case a lot better now than I did when I first saw it.&lt;/p&gt;
+&lt;p&gt;Their new software is looking good too. I can't wait for &lt;a href=&quot;http://www.apple.com/macosx/panther/&quot;&gt;Mac OS X 10.3&lt;/a&gt;. &lt;a href=&quot;http://www.apple.com/macosx/panther/expose.html&quot;&gt;Expose&lt;/a&gt; sounds like a real timesaver (as opposed to moving windows out of the way and minimizing them, trying to find the window you're looking for). And even though windows did have &lt;a href=&quot;http://www.apple.com/macosx/panther/fast_user_switching.html&quot;&gt;fast user switching&lt;/a&gt; first, I think Apple did a much better job at it. From what I've seen during Steve's demo, it's also a &lt;em&gt;lot&lt;/em&gt; faster than Windows XP's fast user switching.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Tue, 24 Jun 2003 07:33:26 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1055255657">
+  <title>A reason to come to .nl!</title>
+  <link>http://www.cyberhq.nl/news/archive/1055255657</link>
+  <description>
+      &lt;p&gt;They have hand-made cookie dough icecream in Castricum near the train station. Quite delicious. I hear &lt;a href=&quot;http://www.benjerry.com/&quot;&gt;Ben &amp; Jerry's&lt;/a&gt; has such a flavour too. I really need to try it.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Tue, 10 Jun 2003 16:34:17 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1054625139">
+  <title>Windows is so easily fooled.</title>
+  <link>http://www.cyberhq.nl/news/archive/1054625139</link>
+  <description>
+      &lt;p&gt;Since windows 2003 `requires' 128MB of RAM at least, I installed it on a machine with 96MB. This takes some modifying of files on the CD, but after that it runs quite fine. I have seen a lot of people ask about how to do this, so I wrote it down here: &lt;a href=&quot;/static/win2003.stx&quot;&gt;Windows Server 2003 with less than 128MB RAM&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;As of yet, I haven't found a free app that can alter files in ISO images, but I'm still searching for one.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Tue, 03 Jun 2003 09:25:39 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1054597569">
+  <title>Finding good music can be troublesome.</title>
+  <link>http://www.cyberhq.nl/news/archive/1054597569</link>
+  <description>
+      &lt;p&gt;I have discovered &lt;a href=&quot;http://www.danaglover.com/&quot;&gt;Dana Glover&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;After not catching her name on TV once, and &lt;em&gt;twice&lt;/em&gt; on the radio, I finally found it out. &quot;Thinking Over&quot; in particular is awesome.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Tue, 03 Jun 2003 01:46:09 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1054565259">
+  <title>Ok, time for some action.</title>
+  <link>http://www.cyberhq.nl/news/archive/1054565259</link>
+  <description>
+      &lt;p&gt;Well, after quite some time (really, it took a long while), I've decided to allow the general public to see this place. The previous attempt (which was quite far along) was unfortunately lost. I had pretty much everything for that in a MySQL database. Nice, but when you make a mistake backing up your databases, it means everything is gone. &lt;/p&gt;
+&lt;p&gt;So, I decided to go for &lt;a href=&quot;http://www.zope.org/&quot;&gt;Zope&lt;/a&gt; instead. Zope comes with the added benefit of having lots of stuff you'd want (user auth, search engines) already built in. It also has its own HTML-like scripting language, called DTML. Be sure to have a look at what Zope can do for you!&lt;/p&gt;
+&lt;p&gt;There is really only one thing I don't like about Zope: it takes up quite a bit of memory. Because of this, the first time it gets accessed in a while, swapping it into memory can take a while. I hope I'll be able to find a fix for this.&lt;/p&gt;
+&lt;p&gt;The navigation bar on your left probably seems a bit empty. This will change in the nearby future. Expect a screenshots section, a section for code I've written, perhaps contact info, etc. &lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Mon, 02 Jun 2003 16:47:39 +0100
+  </pubDate>
+</item>
+<item rdf:about="http://www.cyberhq.nl/news/archive/1054420940">
+  <title>Lessee now.</title>
+  <link>http://www.cyberhq.nl/news/archive/1054420940</link>
+  <description>
+      &lt;p&gt;Ok, so I need a slightly longer &lt;code&gt;story&lt;/code&gt; than the other ones. Just to see if that &lt;strong&gt;STUPID&lt;/strong&gt; piece of shit called Internet Explorer will display the menu at the correct width. The damn thing &lt;em&gt;DOES NOT&lt;/em&gt; understand what a pixel is.&lt;/p&gt;
+
+
+  </description>
+  <pubDate>
+    Sun, 01 Jun 2003 00:42:20 +0100
+  </pubDate>
+</item>
+</rdf:RDF>

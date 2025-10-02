@@ -1,0 +1,17 @@
+#!/usr/bin/perl -w
+use strict;
+use XML::DT;
+#use simple_benchmark; # to get memory size
+
+use Getopt::Long;
+
+my( $in_file, $print);
+GetOptions( 'in_file=s' =>\$in_file);
+$in_file ||= 'test.xml';
+
+dt($in_file,
+   message  => sub{ print "$c\n"} );
+
+
+
+

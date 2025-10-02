@@ -1,0 +1,11 @@
+#!/usr/bin/perl
+
+use CPAN;
+
+#CPAN::Shell->install("XML::Parser");
+
+CPAN::Shell->force("install","P/PH/PHISH/XML-LibXML-1.52.tar.gz");
+CPAN::Shell->install("XML::DT");
+
+__END__
+

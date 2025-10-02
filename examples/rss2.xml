@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns="http://purl.org/rss/1.0/"
+ xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+ xmlns:taxo="http://purl.org/rss/1.0/modules/taxonomy/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:syn="http://purl.org/rss/1.0/modules/syndication/"
+ xmlns:admin="http://webns.net/mvcb/"
+>
+
+<channel rdf:about="http://use.perl.org/~cog/journal/">
+<title>cog's Journal</title>
+<link>http://use.perl.org/~cog/journal/</link>
+<description>cog's use Perl Journal</description>
+<dc:language>en-us</dc:language>
+<dc:rights>use Perl; is Copyright 1998-2004, Chris Nandor. Stories, comments, journals, and other submissions posted on use Perl; are Copyright their respective owners.</dc:rights>
+<dc:date>2004-11-25T15:50:31+00:00</dc:date>
+<dc:publisher>pudge</dc:publisher>
+<dc:creator>cog</dc:creator>
+<dc:subject>Technology</dc:subject>
+<syn:updatePeriod>hourly</syn:updatePeriod>
+<syn:updateFrequency>1</syn:updateFrequency>
+<syn:updateBase>1970-01-01T00:00+00:00</syn:updateBase>
+<items>
+ <rdf:Seq>
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/22002?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21960?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21951?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21950?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21934?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21932?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21919?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21906?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21899?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21874?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21858?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21847?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21835?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21831?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21805?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21803?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21792?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21779?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21760?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21759?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21758?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21742?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21725?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21716?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21711?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21702?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21675?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21674?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21659?from=rss" />
+  <rdf:li rdf:resource="http://use.perl.org/~cog/journal/21649?from=rss" />
+ </rdf:Seq>
+</items>
+<image rdf:resource="http://use.perl.org/images/topics/useperl.gif" />
+</channel>
+
+<image rdf:about="http://use.perl.org/images/topics/useperl.gif">
+<title>cog's Journal</title>
+<url>http://use.perl.org/images/topics/useperl.gif</url>
+<link>http://use.perl.org/~cog/journal/</link>
+</image>
+
+<item rdf:about="http://use.perl.org/~cog/journal/22002?from=rss">
+<title>Lots of things to do...</title>
+<link>http://use.perl.org/~cog/journal/22002?from=rss</link>
+<description>I'm flying to Brazil next Sunday, back to Portugal the Saturday after, going on a train to Lisbon on Monday after that to deal with some YAPC related stuff, back to Aveiro on the same day, flying to London by Friday and back to Portugal the following Monday.&lt;BR&gt;&lt;BR&gt;Meanwhile, I'm working extra time, coming in around 9:30, leaving for about an hour for lunch, going home after 20:00 for dinner, coming back around 21:30 and never leaving before midnight (somewhere between midnight and 03:00).&lt;BR&gt;&lt;BR&gt;I am also installing a new laptop which I'll take to Brazil (a Citydesk something, where I'm installing FC3)&lt;BR&gt;&lt;BR&gt;I still need to:&lt;BR&gt;&lt;BR&gt;- help somebody finish an article until tomorrow&lt;BR&gt;- finish my work&lt;BR&gt;- get things ready to take to Lisbon&lt;BR&gt;- finish my slides for LPW&lt;BR&gt;&lt;BR&gt;I'd like to write more about all this, but you wouldn't imagine the stress going on around here...&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-|</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-25T11:15:45+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21960?from=rss">
+<title>Was that funny?</title>
+<link>http://use.perl.org/~cog/journal/21960?from=rss</link>
+<description>&lt;A HREF="http://use.perl.org/~Beatnik/journal/21942"&gt;Beatnik has cracked his head&lt;/a&gt;. Fortunately, he seems to be in a good mood (the effects of the anesthesia haven't worn out yet, uh?)
+
+&lt;p&gt;Anyway, this reminded me of &lt;A HREF="http://use.perl.org/comments.pl?sid=23684&amp;amp;cid=36195"&gt;several things that happened to me while I was a kid&lt;/a&gt; (and another one when I was 20&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;;-( )
+
+&lt;p&gt;For those who have read my comment and thought "Ouch": that's nothing!!!
+
+&lt;p&gt;You know, I used to fall off my bed when I was kid. Once, I even fell out of bed with a blanket and a cushion, didn't wake up, rolled beneath the bed still sleeping, and got my mother worried in the morning, when she couldn't find me!
+
+&lt;p&gt;But that's still not the funniest! The funniest was one time I did wake up... no, I did not wake up when meeting the floor... I actually woke up when my head got stuck between the bed and the side table!!! And yes, the rest of my body did meet the floor, it was just the head that got left behind!
+
+&lt;p&gt;But if you think that's funny, you should really know what happened to my brother once&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)
+
+&lt;p&gt;My mother used to dress him while he was standing on his bed. Then, she would take one step back, spread her arms wide open, say something like "Come" and he would jump to her arms (yes, kind of what made me bump into a wall once, if you read my comment).
+
+&lt;p&gt;So one day we hear my brother crying. He was sleeping, woke up and started crying. Me and my mother started walking towards his bedroom, while he was walking in our direction. Now, when we saw each other, there were 11 steps of a stair between us, with him on top of those. My brother was still crying a bit, so my mother spreaded her arms and said something like "Oh, my poor baby. Come here."
+
+&lt;p&gt;BIG MISTAKE!!!
+
+&lt;p&gt;Because he did!!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-) He jumped through the stairs&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-) Or at least two or three steps of it...
+</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-22T20:02:04+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21951?from=rss">
+<title>Watch out!!!</title>
+<link>http://use.perl.org/~cog/journal/21951?from=rss</link>
+<description>&lt;A HREF="http://yonkis.com/imagenes01/grua_hero.htm"&gt;How not to do it.&lt;/a&gt;</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-22T14:21:38+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21950?from=rss">
+<title>Mental Note nr. 2</title>
+<link>http://use.perl.org/~cog/journal/21950?from=rss</link>
+<description>Whenever your boss tries to schedulle two very important deadlines on two consecutive days... hit him with a club!!!</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-22T14:10:50+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21934?from=rss">
+<title>TV - The Godfather</title>
+<link>http://use.perl.org/~cog/journal/21934?from=rss</link>
+<description>I noticed that "The Godfather" was playing today, on a Portuguese channel, so I checked the time it would be on...&lt;BR&gt;&lt;BR&gt;From 1:45 to 4:45 a.m.?????? WTF?????&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-|&lt;BR&gt;&lt;BR&gt;I guess I'll pass...&lt;BR&gt;&lt;BR&gt;On other news, my mother is happy that the heat from the fireplace is now distributed (by pipes) to the bedrooms. I'm happy too, of course&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-) *And* warm, which is even more important&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-20T17:24:50+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21932?from=rss">
+<title>Return to Castle Wolfeinstein</title>
+<link>http://use.perl.org/~cog/journal/21932?from=rss</link>
+<description>Heck, I returned&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)&lt;BR&gt;&lt;BR&gt;And they better be carefull with me, because I'm not the sort of player they can put off easily&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)&lt;BR&gt;&lt;BR&gt;I've arrived at a point in the game (once again) where I feel really confortable about it: plenty of ammunition (because one shot for each enemy is sufficient) and my favorite guns:&lt;BR&gt;&lt;BR&gt;1 - Knife - for those situations when you can actually approach the enemy by his back and remain unnoticed&lt;BR&gt;&lt;BR&gt;2 - Revolver with silencer - Pretty cool for when you want to kill someone who's just behind the door; open the door, point to his head, right below the helmet, BAM! Or, actually, PFFF!&lt;BR&gt;&lt;BR&gt;3 - Silent Machine Gun (can you believe this?) - for when you know three guys are entering the room running (it's advisable that you hide behind the door)&lt;BR&gt;&lt;BR&gt;4 - Sniper Gun - need I say anything??????&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)&lt;BR&gt;&lt;BR&gt;5 - Snoop Gun (??) - Yep, it's really cool. I don't usually use the ammunition (it's scarce), but I use it's targetting device to see in the dark/fog/distance. *Then* I use the Sniper!!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)&lt;BR&gt;&lt;BR&gt;6 - Paratrooper Rifle - It's harder to shoot with this one than with the Sniper Gun, but it's automatic, and some guys don't die with a single shot, so...&lt;BR&gt;&lt;BR&gt;Another item I use a lot is the binoculars&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)&lt;BR&gt;&lt;BR&gt;My favorite missions are those where you can't let the alarm sound. I like it, planning ahead and studying their movements. He turns around, you go, kill him, hide, wait for the other, jump from behind his back when he runs to his dead friend, kill him too, kick the alarm system to smash it and proceed to the next obstacle. MUAHAHAHAHAHAHAH!!!!! &amp;gt;:-D&lt;BR&gt;&lt;BR&gt;Oh... how I miss Metal Gear Solid...</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-20T15:46:13+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21919?from=rss">
+<title>ONE YEAR AND A HALF!!!</title>
+<link>http://use.perl.org/~cog/journal/21919?from=rss</link>
+<description>ONE YEAR AND A HALF!!!&lt;BR&gt;&lt;BR&gt;Last night we had some friends over for dinner. There were eight of us and we talked about lots and lots of things.&lt;BR&gt;&lt;BR&gt;ONE YEAR AND A HALF!!!&lt;BR&gt;&lt;BR&gt;At some point, we were discussing what we could cook next time, and somebody mentioned he could bring a griller from his house to ours. And the conversation went like this:&lt;BR&gt;&lt;BR&gt;Guy #1: You know, you have a box right there [and the box was staring at us] that says "Griller". Maybe you do have a griller and you don't know!&lt;BR&gt;&lt;BR&gt;Guy #2: Yeah, sure. That box has been there for ages!&lt;BR&gt;&lt;BR&gt;Guy #1: Hey, one never knows...&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)&lt;BR&gt;&lt;BR&gt;ONE YEAR AND A HALF!!!&lt;BR&gt;&lt;BR&gt;Suddenly, a thought stroke my mind!! "What if?"&lt;BR&gt;&lt;BR&gt;I got up, walked to the box, opened it and... voil&#224;!!! Brand as new!! A griller!!!&lt;BR&gt;&lt;BR&gt;And we've been living in that house for ONE YEAR AND A HALF!!!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-|&lt;BR&gt;</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-19T11:43:41+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21906?from=rss">
+<title>Has anybody bought me anything? :-|</title>
+<link>http://use.perl.org/~cog/journal/21906?from=rss</link>
+<description>By looking at &lt;A HREF="http://www.amazon.co.uk/exec/obidos/registry/2WXQ1XI76UP0H/ref%3Dwl_s_3/202-1796177-2254250"&gt;my wishlist&lt;/a&gt;, it appears that someone has bought me something.
+
+&lt;p&gt;So far so good. Actually, so far so great... but the truth is that it's been that way for over a month now (IIRC).
+
+&lt;p&gt;Being the owner of the list, I can even tell which item(s) I am supposedly being offered... however, that item is "usually dispatched within 24 hours", according to Amazon...
+
+&lt;p&gt;So... can anyone tell me what's going on?&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-|
+
+&lt;p&gt;Quite frankly, the thought that goes on in my mind (I know I'm a weird guy) is that maybe somebody offered me something, now thinks I've already received it and I haven't even said thanks&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-|</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-18T15:42:51+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21899?from=rss">
+<title>Brasil again?</title>
+<link>http://use.perl.org/~cog/journal/21899?from=rss</link>
+<description>&lt;i&gt;Can you go to Brasil next week?&lt;/i&gt;
+
+&lt;p&gt;But apparently I'm going the week after that.</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-17T18:38:45+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21874?from=rss">
+<title>But you're an informatic...</title>
+<link>http://use.perl.org/~cog/journal/21874?from=rss</link>
+<description>People tend to think that because you work with computers you must know everything there is to know about them! Whenever the slightest problem arises, you're the one they call. They get angry at you when you don't have the time (oh, yes, programmers have all the time in the world) or when you don't know what to do (because you *are* a programmer, so you should know).&lt;BR&gt;&lt;BR&gt;Viruses, software that doesn't install successfully, games that don't work properly, or even certain levels of a game that one has difficulty passing!!!  And that's not mentioning people wanting to alter things in programs they bought!!&lt;BR&gt;&lt;BR&gt;I don't know about you, but I've my share of these situations...&lt;BR&gt;&lt;BR&gt;In the last couple of years, I started saying things like "Yes, but I don't use Windows, I have no idea what might be causing that" (truly!), or "I'm a programmer, that's what I do. I code. Show me code and I will fix it!", but that seems to no avail...&lt;BR&gt;&lt;BR&gt;Here's a couple of the latest ones:&lt;BR&gt;&lt;BR&gt;Trouble number 1:&lt;BR&gt;&lt;BR&gt;Somebody from my family called me this weekend. His boss bought a new computer and is using it to listen to music. His problem arises when the screensaver starts... Apparently, there's some strange effect on the screen... but he doesn't know how to explain it... Eventually, we got to a point in the conversation where he was asking me why the screensaver would start if there was someone next to it listening to the music!&lt;BR&gt;&lt;BR&gt;Trouble number 2:&lt;BR&gt;&lt;BR&gt;Somebody from my family (again), who happens to be a psychiatrist, sent me a message saying her computer is behaving strangely, and asking me to go see it when I pass near by... My mother (who happens to have a sense of humor and knows what I go through with that) says that if the problem is the computer behaving strangely, then she, being a psychiatrist, should be the one to solve it, and not me!&lt;BR&gt;&lt;BR&gt;Man... I know it's not their fault, but... for pity's sake!!!&lt;BR&gt;</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-16T11:49:24+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21858?from=rss">
+<title>Automatic Config</title>
+<link>http://use.perl.org/~cog/journal/21858?from=rss</link>
+<description>It's quite easy, actually...&lt;BR&gt;&lt;BR&gt;1) Check if it's Saturday or Sunday&lt;BR&gt;&lt;BR&gt;2) Check if it's a Holiday&lt;BR&gt;&lt;BR&gt;3) Check in my "days off" file to see if there's an entry for this day&lt;BR&gt;&lt;BR&gt;4) Check what time it is&lt;BR&gt;&lt;BR&gt;Et voil&#225;! I can see automatically discover whether I'm working or not and have a different configuration deppending on that!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-D&lt;BR&gt;&lt;BR&gt;Now... you wouldn't happen to know how to run a command in a specific workspace, would you? (running Gnome, here)</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-15T12:00:09+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21847?from=rss">
+<title>The monger of the beast?</title>
+<link>http://use.perl.org/~cog/journal/21847?from=rss</link>
+<description>I must say that my current experience on &lt;A HREF="http://www.perlmonks.org/index.pl?node_id=326280"&gt;Perl Monks&lt;/a&gt; is a bit weird...</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-14T15:42:16+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21835?from=rss">
+<title>The best thing about visiting my parents...</title>
+<link>http://use.perl.org/~cog/journal/21835?from=rss</link>
+<description>...is probably the food&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)&lt;BR&gt;&lt;BR&gt;Hum... it smells so good&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-) And there I go!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-D&lt;BR&gt;&lt;BR&gt;By the way, it's "Bolinhos de bacalhau" ("codfish cookies", I guess)&lt;BR&gt;&lt;BR&gt;Yummi, yummi&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-13T14:01:36+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21831?from=rss">
+<title>Urgh...</title>
+<link>http://use.perl.org/~cog/journal/21831?from=rss</link>
+<description>Too much work make cog go crazy...&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;;-(</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-12T20:26:08+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21805?from=rss">
+<title>Hotel booked</title>
+<link>http://use.perl.org/~cog/journal/21805?from=rss</link>
+<description>I just booked my hotel for &lt;A HREF="http://london.pm.org/lpw/"&gt;LPW&lt;/a&gt;.
+
+&lt;p&gt;Yes, Purdy, I'm afraid it's the same &lt;A HREF="http://www.cairnhotelgroup.com/index.htm"&gt;hotel&lt;/a&gt; &lt;A HREF="http://use.perl.org/~Purdy/journal/21686"&gt;you're staying in&lt;/a&gt; O:-)
+
+&lt;p&gt;Now I need to find how to go there from the Gatwick airport&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-11T14:41:46+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21803?from=rss">
+<title>Posters</title>
+<link>http://use.perl.org/~cog/journal/21803?from=rss</link>
+<description>Besides Mark Lentczner's &lt;A HREF="http://www.ozonehouse.com/mark/blog/code/PeriodicTable.html"&gt;Periodic Table of the Operators&lt;/a&gt; and Ian Langworth's &lt;A HREF="http://langworth.com/PerlTestCard"&gt;PerlTestCard&lt;/a&gt;, what other things (read: posters) could a Perl, er... fanatic considerer "painting" some walls with?&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)
+</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-11T11:19:54+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21792?from=rss">
+<title>Reasons to go to YAPC::EU::2005 in Braga, Portugal</title>
+<link>http://use.perl.org/~cog/journal/21792?from=rss</link>
+<description>Given that I'm one of the organizers for the next &lt;A HREF="http://www.yapceurope.org/"&gt;YAPC::EU&lt;/a&gt;, I thought I should do something to let you know of the reasons why you'd probably like to go there.
+
+&lt;p&gt;So, from now on, every once in a while, you'll find a post on my journal that has something to do with &lt;A HREF="http://braga.yapceurope.org/"&gt;YAPC::EU::2005&lt;/a&gt; in Braga, Portugal&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)
+
+&lt;p&gt;I hope you like them&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)
+</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-10T16:14:45+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21779?from=rss">
+<title>Date:: ... MakeHash? :-|</title>
+<link>http://use.perl.org/~cog/journal/21779?from=rss</link>
+<description>&lt;A HREF="http://jose-castro.org/code/Date-MakeHash-0.01.tar.gz"&gt;Date::MakeHash&lt;/a&gt;, a prototype (OK, OK, I couldn't sleep).
+
+&lt;p&gt;What I'd like to know is:
+
+&lt;p&gt;1) Is it any good?
+
+&lt;p&gt;2) Does something like that already exist on the CPAN? (because if it does, I'm having trouble finding it)
+
+&lt;p&gt;3) If it is any good and nothing like it exists (yeah, sure, get real), any general comments on it?
+
+&lt;p&gt;TIA&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-09T10:43:06+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21760?from=rss">
+<title>Ximian Evolution</title>
+<link>http://use.perl.org/~cog/journal/21760?from=rss</link>
+<description>&lt;code&gt;go-ximian: 1.0 (Mon Jun  9 15:09:08 EDT 2003)&lt;/code&gt;
+
+&lt;p&gt; &lt;code&gt;First I'm going to verify your RPM database.  Pre-existing problems &lt;/code&gt;
+&lt;br&gt; &lt;code&gt;with your database could cause the Ximian Installer to fail, possibly &lt;/code&gt;
+&lt;br&gt; &lt;code&gt;leading to system corruption.  This should only take a few seconds.&lt;/code&gt;
+
+&lt;p&gt;They'll corrupt my system in only a few seconds?&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)
+</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-08T13:02:08+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21759?from=rss">
+<title>CPAN::Mini</title>
+<link>http://use.perl.org/~cog/journal/21759?from=rss</link>
+<description>Sing along:&lt;BR&gt;&lt;BR&gt;CPAN::Mini is so great,&lt;BR&gt;Thank you Randal, and hurray!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-D&lt;BR&gt;&lt;BR&gt;I'm not so good at this, so what?&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-08T12:40:44+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21758?from=rss">
+<title>Random Testing</title>
+<link>http://use.perl.org/~cog/journal/21758?from=rss</link>
+<description>So... what do you do when you're testing functions that should return random things?
+</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-08T10:59:40+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21742?from=rss">
+<title>Important note on journals</title>
+<link>http://use.perl.org/~cog/journal/21742?from=rss</link>
+<description>Just in case you're wondering why no one comments on your journal entries, go check if you have the comments enabled.&lt;BR&gt;&lt;BR&gt;The reason I'm saying this is because from time to time I see new users (which apparently have interesting things to say) posting without enabling comments.&lt;BR&gt;&lt;BR&gt;I don't think they really mean their entries not to be commented, they probably just miss the button or something&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-06T22:17:30+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21725?from=rss">
+<title>Strawberries</title>
+<link>http://use.perl.org/~cog/journal/21725?from=rss</link>
+<description>Some of my friends, including Alberto, are saying I have some kind of problem, so I decided to tell all of you that I don't.&lt;BR&gt;&lt;BR&gt;They say that I go completely insane everytime someone mentions strawberries, which is completely abs... hum... strawberries...&lt;BR&gt;&lt;BR&gt;Strawberries...&lt;BR&gt;&lt;BR&gt;Strawberries!!!&lt;BR&gt;&lt;BR&gt;STRAWBERRIES!!!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-O&lt;BR&gt;&lt;BR&gt;UAAAAAAAAAAAAAAAAAAAAHHHHHHHH!!!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-O&lt;BR&gt;&lt;BR&gt;ME WANT STRAWBERRIES!!!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-O&lt;BR&gt;&lt;BR&gt;KILL GODZILLA!!!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-O HE KEEPER OF STRAWBERRIES!!!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-O&lt;BR&gt;&lt;BR&gt;STRAAAAAAAAAAWWW - BEEEEEEEEEEEEEEEE - RRRRRRRRRIIIIIEEEEEEEESSSSSSSSSSSSSS!!!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-O&lt;BR&gt;&lt;BR&gt;Uh, what? What was that?&lt;BR&gt;&lt;BR&gt;So, anyway, now you know there is nothing wrong with me. As you can see, I act completely normally when it comes to strawberries, right? Hum... strawberries...&lt;BR&gt;</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-05T10:25:32+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21716?from=rss">
+<title>Domain</title>
+<link>http://use.perl.org/~cog/journal/21716?from=rss</link>
+<description>&lt;A HREF="http://jose-castro.org/"&gt;Finnaly, I've got one!&lt;/a&gt;&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-D</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-04T21:11:32+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21711?from=rss">
+<title>Lingua::Identify: first patch received</title>
+<link>http://use.perl.org/~cog/journal/21711?from=rss</link>
+<description>I had never thought there was such a need for this kind of tool... really!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)&lt;BR&gt;&lt;BR&gt;Every other day I receive mail from people suggesting a couple of features, saying thanks and so on.&lt;BR&gt;&lt;BR&gt;This time, I received a patch!&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-) The first one&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-) On a very embarrassing bug&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-X&lt;BR&gt;&lt;BR&gt;Code fixed (thanks, Matti), you shall see a new version on the CPAN tomorrow morning (for some definition of morning, anyway).&lt;BR&gt;</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-04T16:40:37+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21702?from=rss">
+<title>The Six Arts</title>
+<link>http://use.perl.org/~cog/journal/21702?from=rss</link>
+<description>Can anyone tell me what the six arts are?&lt;BR&gt;&lt;BR&gt;So far, I'm with literature, painting, music, theater and sculpture... that's five...&lt;BR&gt;</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-04T11:11:04+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21675?from=rss">
+<title>New editions of some Perl books</title>
+<link>http://use.perl.org/~cog/journal/21675?from=rss</link>
+<description>I heard that Advanced Perl Programming was having a new edition coming up...&lt;BR&gt;&lt;BR&gt;What Perl books are about to see a new edition released?&lt;BR&gt;&lt;BR&gt;Anyone?&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-|</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-03T10:50:25+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21674?from=rss">
+<title>Recycling</title>
+<link>http://use.perl.org/~cog/journal/21674?from=rss</link>
+<description>This weekend, for the very first time in my life, I deliberately took a huge pile of papers to a recycling bin&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)&lt;BR&gt;&lt;BR&gt;Sure, some of you might be thinking "What, just now?" Hey, most of my friends aren't doing anything of that, you know?&lt;BR&gt;&lt;BR&gt;Sure, some of you might be thinking "What for?" Well, I really don't know, because I don't have the big picture, but it sure felt good&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-)</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-03T10:49:36+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21659?from=rss">
+<title>Problems with search.cpan.org?</title>
+<link>http://use.perl.org/~cog/journal/21659?from=rss</link>
+<description>Can anyone explain me what is wrong with &lt;A HREF="http://search.cpan.org/~cog/Lingua-Identify-0.05/"&gt;this page&lt;/a&gt; on search.cpan.org?&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-|
+
+&lt;p&gt;You see, Lingua::Identify currently has meta-information of 19 languages... on that page, only one of them appears... and even that one has the wrong link... it's the PT file, and it links to NL (and also shows the description of NL...)
+
+&lt;p&gt;It looks as something's really wrong with the module, but it isn't, really (apart from the author, of course). If you browse the files, you'll see that &lt;A HREF="http://search.cpan.org/src/COG/Lingua-Identify-0.05/lib/Lingua/Identify/"&gt;everything seems to be in the right place&lt;/a&gt;...
+
+&lt;p&gt;So... what's going on?&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-|
+</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-02T17:18:39+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+<item rdf:about="http://use.perl.org/~cog/journal/21649?from=rss">
+<title>Anytime now...</title>
+<link>http://use.perl.org/~cog/journal/21649?from=rss</link>
+<description>My copy of So long, and Thanks for all the Fish should be showing up anytime
+now... given that I just bought another copy of it&lt;nobr&gt; &lt;wbr&gt;&lt;/nobr&gt;:-|
+</description>
+<dc:creator>cog</dc:creator>
+<dc:date>2004-11-02T11:53:14+00:00</dc:date>
+<dc:subject>journal</dc:subject>
+</item>
+
+</rdf:RDF>

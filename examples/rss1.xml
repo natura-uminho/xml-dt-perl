@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+xmlns:dc="http://purl.org/dc/elements/1.1/"
+xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+xmlns:admin="http://webns.net/mvcb/"
+xmlns:cc="http://web.resource.org/cc/"
+xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="http://null.perl-hackers.net/">
+<title>Albie&apos;s Weblog</title>
+<link>http://null.perl-hackers.net/</link>
+<description></description>
+<dc:creator></dc:creator>
+<dc:date>2004-11-25T09:35:08+00:00</dc:date>
+<admin:generatorAgent rdf:resource="http://www.movabletype.org/?v=3.121" />
+
+
+<items>
+<rdf:Seq><rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/half_life_2.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/it_works_it_wor.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/user_support.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/windows_shit.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/rsser_part_two.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/rsser.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/palm_zire_31.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/the_perl_review.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/patrick_volkerd.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/need_for_speed.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/syndication.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/the_dictionary.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/this_weblog.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/dictionary_proj.html" />
+<rdf:li rdf:resource="http://null.perl-hackers.net/archives/2004/11/going_to_other.html" />
+</rdf:Seq>
+</items>
+
+</channel>
+
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/half_life_2.html">
+<title>Half Life 2</title>
+<link>http://null.perl-hackers.net/archives/2004/11/half_life_2.html</link>
+<description><![CDATA[<p>I never played Half Life 1. People around me talked a lot about it, but I did never try it. Half Life 2 is out and friends talked a lot about it again. Well, I tried it!<br />
+<p>Amazing graphics! Amazing! And it runs smooth on an AMD Athlon 1700+. It rocks and rolls! Amazing!</p>]]></description>
+<dc:subject>Computer Games</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-25T09:35:08+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/it_works_it_wor.html">
+<title>It Works! It Works!</title>
+<link>http://null.perl-hackers.net/archives/2004/11/it_works_it_wor.html</link>
+<description><![CDATA[<p>Ok, user support complete for a few... days, I hope. The program is running and giving results. Uff!</p>]]></description>
+<dc:subject>Linux</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-23T17:12:00+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/user_support.html">
+<title>User support</title>
+<link>http://null.perl-hackers.net/archives/2004/11/user_support.html</link>
+<description><![CDATA[<p>Continuing the last post story, the user installed the application. Finally. But, no, my headache is not over, yet. Now she can't run it. First, she tries to execute it on <tt>/opt/bin/</tt> as a user, and the program does not work because it needs to create temporary files. Also, she can't execute it in her home directory because the program is not in the path. And to end up with, she doesn't know how to change her path. Oh, God!</p>]]></description>
+<dc:subject>Linux</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-23T14:59:51+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/windows_shit.html">
+<title>Windows shit</title>
+<link>http://null.perl-hackers.net/archives/2004/11/windows_shit.html</link>
+<description><![CDATA[<p>In my master thesis I wrote a software and the install procedure is based on autoconf/automake stuff. I heard there are better ways, but this is not bad.<br />
+<p><br />
+So far so good. Various people installed it, and it work. Now, a girl doing PhD got it, and couldn't install it. After a conversation with about 15 mails I got the problem: she unziped the tarball with Winzip. And Winzip don't look to files as bytes sequences... at least, not textual files. It adds that annoying ^M: Windows shit!!</p>]]></description>
+<dc:subject>Linux</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-22T19:47:15+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/rsser_part_two.html">
+<title>RSSer - Part Two</title>
+<link>http://null.perl-hackers.net/archives/2004/11/rsser_part_two.html</link>
+<description><![CDATA[<p>Now, the RSSer is a little more dynamic. Now, there are two scripts. The first one fetches the feeds and creates a database. The other, is a navigation CGI you can see <a href="http://eremita.di.uminho.pt/albin/rsser/rsser.cgi">here</a>.</p>]]></description>
+<dc:subject>Linux</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-21T16:47:04+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/rsser.html">
+<title>RSSer</title>
+<link>http://null.perl-hackers.net/archives/2004/11/rsser.html</link>
+<description><![CDATA[<p>Today I wrote a new tool: RSSer. It takes a configuration file with an ID and a RSS-feed URL per-line. Then, it fetches those feeds, process them and create a single page with them ordered.<br />
+<p><br />
+OK, maybe there are already tools like these. But this is mine and it was very fun to write. About 100 lines including HTML and StyleSheet.<br />
+<p><br />
+Want to see the result? Point <a href="http://eremita.di.uminho.pt/~ambs/rsser">here</a>. It is static, by the way. Send comments, please.<br />
+<p>Now, I don't know if I should make this more robust and put on CPAN. What do you think?<br />
+<P>Very soon, I might also add some more dynamism... to create a static database, and add a CGI to make the site browsable and configurable.</p>]]></description>
+<dc:subject>Perl</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-20T18:53:49+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/palm_zire_31.html">
+<title>Palm Zire 31</title>
+<link>http://null.perl-hackers.net/archives/2004/11/palm_zire_31.html</link>
+<description><![CDATA[<p>I just bought a Palm. For years I wondered if I would buy, or not one. Well, I bought it. It is very nice for the price, with color display, some nice software and, hopefully, it would be useful.<br />
+<p><br />
+Now, the next thing I need to do is... know how to use it in Linux. Not properly the synchronization stuff. I just want to be able to copy files to and from it. <br />
+<p><br />
+I need to buy a memory card so I can hear some music too. In fact, that's why I need to learn how to copy these files under Linux.</p>]]></description>
+<dc:subject>Linux</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-19T21:43:44+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/the_perl_review.html">
+<title>The Perl Review</title>
+<link>http://null.perl-hackers.net/archives/2004/11/the_perl_review.html</link>
+<description><![CDATA[<p>I think most of the perl users that read my blog (I just can think on one person) already subscribe The Perl Review. But if I am wrong, you are from Europe and you like Perl, subscribe <a href="http://www.theperlreview.com">The Perl Review</a>. We need a couple more subscribers such that printing in Europe is possible.</p>]]></description>
+<dc:subject>Perl</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-18T08:18:52+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/patrick_volkerd.html">
+<title>Patrick Volkerding is sick</title>
+<link>http://null.perl-hackers.net/archives/2004/11/patrick_volkerd.html</link>
+<description><![CDATA[<p>People who know me, know that I'm a Slackware freak. So, I feel I should post here something about Pat. He is sick. He needs help. Basically, if you are a doctor or know a good one, please read this <a href="http://slackware.osuosl.org/slackware-current/PAT-NEEDS-YOUR-HELP.txt">link</a>.<br />
+</p>]]></description>
+<dc:subject>Linux</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-16T21:01:22+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/need_for_speed.html">
+<title>Need for speed Underground - 2</title>
+<link>http://null.perl-hackers.net/archives/2004/11/need_for_speed.html</link>
+<description><![CDATA[<p>Two days without entries, and this is all NFSU2 fault. The game is very nice, with some stolen features from Grand Theft Auto. Not compared to GTA in style, but still a good game while we wait for GTA-SanAndreas.<br />
+<p>This is the first game where the car handling is very good, although I play this using a keyboard (yuck!). Also, the catch-up of other speeders is an interesting add-on, as well as the possibility to drive along a city. Regarding driving along the city, they added traffic signs showing directions... very handy.<br />
+<p>A much better game than the original NFSU.</p>]]></description>
+<dc:subject>Computer Games</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-15T09:42:40+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/syndication.html">
+<title>Syndication</title>
+<link>http://null.perl-hackers.net/archives/2004/11/syndication.html</link>
+<description><![CDATA[<p>I forgot to told you, my dear readers, that this blog is syndicated on <a href="http://planet.botfu.org">Planet BotFu</a>, where all the folks from <tt>#botfu</tt> blog their lifes.</p>]]></description>
+<dc:subject>Misc</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-12T11:05:52+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/the_dictionary.html">
+<title>The Dictionary Project</title>
+<link>http://null.perl-hackers.net/archives/2004/11/the_dictionary.html</link>
+<description><![CDATA[<p>Remember the dictionary project? Unfortunately, I didn't know correctly Portuguese legislation. The copyright is still active, given that we must count 70 years from the author death, and not 70 years from the dictionary publishing, as I imagined.</p>]]></description>
+<dc:subject>Misc</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-11T20:09:44+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/this_weblog.html">
+<title>This Weblog</title>
+<link>http://null.perl-hackers.net/archives/2004/11/this_weblog.html</link>
+<description><![CDATA[<p>As I said previously on <tt>use.perl</tt>, I might have lost readers. I wonder how many of them continue to read my stupid entries. If you are one of them, thanks! I'll continue to write stupid entries! <tt>:-)</tt></p>]]></description>
+<dc:subject>Misc</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-10T19:06:36+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/dictionary_proj.html">
+<title>Dictionary Project</title>
+<link>http://null.perl-hackers.net/archives/2004/11/dictionary_proj.html</link>
+<description><![CDATA[<p>To have a free-available, open-source dictionary is difficult. There are some easy to access using the web, but you can't just download it and to what you want with it. If this is a little true to the English, imagine for the Portuguese.<br />
+<p>Given that, our group at the Minho's University (Braga, Portugal) started a new project. To digitalize an old (copyright free) dictionary. It is too bad to do OCR, so we need help. It consists of about 1500 pages. So, we invite people to digitalize a page of the dictionary. Of course, we ask specially to Portuguese or Brazillian folks, given that sometimes it is hard to understand the image, and you need to get from context.<br />
+<p>Here is the address for the interested: <a href="http://eremita.di.uminho.pt/~ambs/dicionario/index.html">Dictionary Project</a></p>]]></description>
+<dc:subject>Misc</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-09T14:25:12+00:00</dc:date>
+</item>
+<item rdf:about="http://null.perl-hackers.net/archives/2004/11/going_to_other.html">
+<title>Going to other universities</title>
+<link>http://null.perl-hackers.net/archives/2004/11/going_to_other.html</link>
+<description><![CDATA[<p>Today I'm going to Oporto, to the university where they teach languages, linguistics an so on. This is a nice trip. Can you guess why?<br />
+<p>Yeah, girls. Tons of them.<br />
+<p>I don't why they don't like engineer or sciences (well, most of them), but we will discuss that later, on another blog entry.</p>]]></description>
+<dc:subject>Misc</dc:subject>
+<dc:creator>null</dc:creator>
+<dc:date>2004-11-08T11:23:08+00:00</dc:date>
+</item>
+
+
+</rdf:RDF>

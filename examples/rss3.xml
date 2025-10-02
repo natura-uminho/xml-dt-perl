@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/">
+<channel rdf:about="http://vidar.gimp.org/blog/vidar.rss">
+<title>Vidar</title>
+<link>http://vidar.gimp.org/blog/</link>
+<description>Vidar's blog-like thingamabob</description>
+<items>
+<rdf:Seq>
+<rdf:li resource="http://vidar.gimp.org/blog/index.php/1099397074" />
+<rdf:li resource="http://vidar.gimp.org/blog/index.php/1099573953" />
+<rdf:li resource="http://vidar.gimp.org/blog/index.php/1099610351" />
+<rdf:li resource="http://vidar.gimp.org/blog/index.php/1100083331" />
+</rdf:Seq></items></channel>
+<item rdf:about="http://vidar.gimp.org/blog/index.php/1099397074">
+<title>Eek! I'm blogging, I'm blogging!
+</title>
+<link>http://vidar.gimp.org/blog/index.php/1099397074</link>
+<description>&lt;p&gt;
+So, it finally happened. I'm expressing my uniqueness and
+individuality by doing exactly the same as millions of others.
+Which uncanny force has convinced me that what I write
+here will actually be read by anyone who gives a damn?
+Am I that important? I doubt it.
+&lt;/p&gt;
+&lt;p&gt;
+Truth be told, even the very word &quot;blog&quot;
+tends to offend me. The very essence of the word
+projects laziness that even a certified sloth would envy.
+It was originally called &quot;web log&quot;,
+but that was too complicated, I guess.
+Not unlike the American version of &quot;aluminium&quot;.
+&lt;/p&gt;
+&lt;p&gt;
+Yet, here I am, writing this. And it's kind of fun.
+I might even do it again. :)
+&lt;/p&gt;
+</description>
+<pubDate>Tue, 02 Nov 2004 14:04:24 +0100
+</pubDate>
+</item>
+<item rdf:about="http://vidar.gimp.org/blog/index.php/1099573953">
+<title>The mandatory election comment...
+</title>
+<link>http://vidar.gimp.org/blog/index.php/1099573953</link>
+<description>&lt;p&gt;
+I'm not going to say much, but I stumbled across
+an entry by Jonathan Simms, which pretty much sums up my feelings
+about the issue; 
+&lt;a href=&quot;http://www.livejournal.com/users/slyfun/978.html&quot;&gt;&quot;What now?&quot;&lt;/a&gt;.
+&lt;/p&gt;
+</description>
+<pubDate>Thu, 04 Nov 2004 14:08:18 +0100
+</pubDate>
+</item>
+<item rdf:about="http://vidar.gimp.org/blog/index.php/1099610351">
+<title>Seen Saw?
+</title>
+<link>http://vidar.gimp.org/blog/index.php/1099610351</link>
+<description>&lt;p&gt;
+Just finished watching
+&lt;a href=&quot;http://www.imdb.com/title/tt0387564/&quot;&gt;Saw&lt;/a&gt;.
+Good movie. It was actually even a tad scary, a
+quality I've mostly been unsuccessful in spotting
+in many of the recent horror productions.
+&lt;/p&gt;
+</description>
+<pubDate>Fri, 05 Nov 2004 00:12:53 +0100
+</pubDate>
+</item>
+<item rdf:about="http://vidar.gimp.org/blog/index.php/1100083331">
+<title>Character animation is FUN!
+</title>
+<link>http://vidar.gimp.org/blog/index.php/1100083331</link>
+<description>&lt;p&gt;
+I've rediscovered &lt;a href=&quot;http://www.blender3d.org/&quot;&gt;Blender&lt;/a&gt;
+lately. It's been quite a while since my last run of 3D-fever,
+and while Blender was rather amazing back then (huh, it'sprobably around
+2 years ago), it's a damn impressive piece of work now!
+Definitely work checking out if you're into that kind of stuff.
+And of course, it's free, as in happy little butterflies. :)
+&lt;/p&gt;
+&lt;p&gt;
+I've mainly been playing with character and facial animation
+this time around. Hopefully I'll get around to making something
+neat to justify all the hours I've put into it. Stay tuned. ;)
+&lt;/p&gt;
+</description>
+<pubDate>Wed, 10 Nov 2004 11:39:09 +0100
+</pubDate>
+</item>
+</rdf:RDF>
